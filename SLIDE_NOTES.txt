@@ -1,0 +1,26 @@
+SLIDE NOTES (5 min, 6 slides)
+
+1. Question
+- Can inflation, Fed rate, S&P 500, GDP predict unemployment? (2000-2008)
+- Where: notebook top, figures/01_timeline.png
+
+2. Data
+- Real FRED + Yahoo data. 1 row per month.
+- Where: sections 1, 2
+
+3. Findings
+- Fed rate: r = -0.92
+- Stocks down -> unemployment up 79% of the time (normally 46%)
+- Where: 3b, 3c, figures/08_lead_lag.png
+
+4. Method
+- Train 2001-2006, test 2007-2008
+- Where: section 4
+
+5. Results
+- VAR best: 19% better than "same as today" (6 months)
+- Where: 5b, figures/05_actual_vs_predicted.png
+
+6. Limits
+- Models too sure in 2008. Too little data.
+- Where: section 8
